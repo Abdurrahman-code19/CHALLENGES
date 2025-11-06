@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technical Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <header>JavaScript Documentation</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Variables">Variables</a>
+    <a class="nav-link" href="#Functions">Functions</a>
+    <a class="nav-link" href="#Loops">Loops</a>
+    <a class="nav-link" href="#Objects_and_Arrays">Objects and Arrays</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>JavaScript is a scripting language used to create and control dynamic content on websites.</p>
+      <p>It is widely used for building interactive websites and web apps.</p>
+      <p>JavaScript can manipulate the DOM, handle events, and make asynchronous requests.</p>
+      <p>It is supported by all modern web browsers.</p>
+      <p>JavaScript is essential in front-end development along with HTML and CSS.</p>
+      <code>console.log("Hello, world!");</code>
+      <ul>
+        <li>Client-side language</li>
+        <li>Dynamic typing</li>
+        <li>Prototype-based</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Variables">
+      <header>Variables</header>
+      <p>Variables store data values and are declared using var, let, or const.</p>
+      <p>`let` and `const` were introduced in ES6 and are block-scoped.</p>
+      <code>let name = "Alice";</code>
+      <p>`var` is function-scoped and hoisted.</p>
+      <p>Use `const` for variables that should not change.</p>
+      <code>const pi = 3.14;</code>
+      <ul>
+        <li>var</li>
+        <li>let</li>
+        <li>const</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+      <p>Functions are blocks of code that perform specific tasks.</p>
+      <p>You can define functions using function declarations or expressions.</p>
+      <code>function greet() { return "Hi!"; }</code>
+      <p>Arrow functions were introduced in ES6.</p>
+      <code>const greet = () => "Hi!";</code>
+      <p>Functions help organize and reuse code.</p>
+      <ul>
+        <li>Function declaration</li>
+        <li>Function expression</li>
+        <li>Arrow function</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Loops">
+      <header>Loops</header>
+      <p>Loops allow you to run a block of code multiple times.</p>
+      <p>Common loops are `for`, `while`, and `do...while`.</p>
+      <code>for (let i = 0; i < 5; i++) { console.log(i); }</code>
+      <p>`for...of` and `for...in` are used for iterating over objects and arrays.</p>
+      <p>Use `break` to exit a loop early.</p>
+      <ul>
+        <li>for loop</li>
+        <li>while loop</li>
+        <li>do...while loop</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Objects_and_Arrays">
+      <header>Objects and Arrays</header>
+      <p>Objects store key-value pairs.</p>
+      <p>Arrays store ordered lists of values.</p>
+      <code>const person = { name: "Bob", age: 30 };</code>
+      <p>Use dot or bracket notation to access object properties.</p>
+      <code>const fruits = ["apple", "banana"];</code>
+      <p>Arrays and objects are foundational data structures in JavaScript.</p>
+      <ul>
+        <li>Object literals</li>
+        <li>Array methods</li>
+        <li>Nested structures</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

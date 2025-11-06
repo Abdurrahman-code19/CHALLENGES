@@ -1,0 +1,100 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #0f172a;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+#navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+}
+
+#navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Welcome Section */
+#welcome-section {
+  height: 100vh;
+  background: linear-gradient(to right, #1e3a8a, #6366f1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+#welcome-section h1 {
+  font-size: 2.5rem;
+}
+
+/* Projects Section */
+#projects {
+  padding: 4rem 2rem;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.project-tile {
+  margin: 2rem auto;
+  max-width: 320px;
+}
+
+.project-tile img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.project-tile p {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Contact Section */
+#contact {
+  padding: 3rem 2rem;
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+}
+
+#profile-link {
+  color: #60a5fa;
+  text-decoration: none;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+  #welcome-section h1 {
+    font-size: 1.8rem;
+  }
+
+  #navbar ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .project-tile {
+    width: 90%;
+  }
+}
